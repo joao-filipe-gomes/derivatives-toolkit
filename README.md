@@ -2,6 +2,8 @@
 
 Small Python library with the corporate-hedging calculations I worked through in Excel for a postgraduate course on derivatives: pricing currency forwards with the bank's margin, hedging a foreign-currency loan, extending a forward, futures margin accounts, interest-rate swaps, and choosing between a put option and a forward.
 
+> **What this shows:** Corporate hedging in code: currency forwards with the bank's margin, loan hedges and options. Written so that a finance team can read the logic and check the numbers.
+
 ![Put vs forward](docs/put_vs_forward.png)
 
 All numbers in this repository are **fictional**.
