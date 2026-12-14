@@ -1,4 +1,4 @@
-# Derivatives toolkit (Python)
+<img src="assets/banner.png" alt="Derivatives Toolkit" width="100%">
 
 Small Python library with the corporate-hedging calculations I worked through in Excel for a postgraduate course on derivatives: pricing currency forwards with the bank's margin, hedging a foreign-currency loan, extending a forward, futures margin accounts, interest-rate swaps, and choosing between a put option and a forward.
 
